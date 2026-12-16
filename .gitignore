@@ -60,3 +60,13 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# Local package workspace and credentials
+.DS_Store
+.swiftpm/
+DerivedData/
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
